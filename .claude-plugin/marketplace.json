@@ -8,7 +8,7 @@
     {
       "name": "checkout-ux",
       "description": "Checks and fixes the cart and checkout of an online store. Follows the amount from cart to pay button to submitted order, counts delivery once, separates a declined card from an unknown payment result, and confirms only real orders.",
-      "source": "./",
+      "source": "./plugin",
       "author": {
         "name": "Aseel Shaheen"
       }

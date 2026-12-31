@@ -1,8 +1,8 @@
 {
   "name": "checkout-ux",
-  "displayName": "Checkout UX",
+  "displayName": "Checkout UX: Cart & Payment Review",
   "description": "Checks and fixes the cart and checkout of an online store. Follows the amount from cart to pay button to submitted order, counts delivery once, separates a declined card from an unknown payment result, and confirms only real orders.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Aseel Shaheen"
   },
