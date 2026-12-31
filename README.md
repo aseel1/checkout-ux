@@ -1,4 +1,4 @@
-# Checkout UX
+# Checkout UX: Cart & Payment Review
 
 Helps your AI coding assistant get one part of an online store right: the cart and checkout.
 
