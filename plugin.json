@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "checkout-ux",
+  "version": "0.1.0",
+  "description": "Checks and fixes the cart and checkout of an online store. Follows the amount from cart to pay button to submitted order, counts delivery once, separates a declined card from an unknown payment result, and confirms only real orders.",
+  "author": {
+    "name": "Aseel Shaheen"
+  },
+  "license": "MIT",
+  "keywords": [
+    "checkout",
+    "cart",
+    "e-commerce",
+    "order-total",
+    "shipping",
+    "payment",
+    "guest-checkout",
+    "checkout-ux"
+  ],
+  "homepage": "https://github.com/aseel1/checkout-ux",
+  "repository": "https://github.com/aseel1/checkout-ux"
+}
